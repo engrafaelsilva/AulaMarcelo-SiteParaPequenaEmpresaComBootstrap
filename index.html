@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Energia Solar | Startup Sustentável</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <i class="bi bi-sun-fill me-2" style="color:#2ecc71;font-size:2rem"></i>
+        EnergiaSolar
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beneficios">Benefícios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#simulador">Simulador</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section d-flex align-items-center justify-content-center">
+    <div class="hero-overlay"></div>
+    <div class="container position-relative">
+      <div class="hero-content py-5">
+        <h1 class="hero-title mb-3">Energia Sustentável para o Futuro</h1>
+        <p class="hero-subtitle mb-4">Transforme sua casa em uma fonte de energia limpa e economize até 90% na sua conta de luz com nossas soluções inteligentes.</p>
+        <div class="d-flex flex-wrap justify-content-center mb-4">
+          <a href="#simulador" class="btn btn-cta mb-2">Descubra Quanto Você Pode Economizar</a>
+          <a href="#beneficios" class="btn btn-alt mb-2">Saiba Mais</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <strong>90%</strong>
+            <span>Economia na Conta</span>
+          </div>
+          <div class="metric-card">
+            <strong>25 Anos</strong>
+            <span>Garantia Total</span>
+          </div>
+          <div class="metric-card">
+            <strong>100%</strong>
+            <span>Energia Limpa</span>
+          </div>
+        </div>
+        <span class="scroll-down"><i class="bi bi-chevron-double-down"></i></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefícios -->
+  <section id="beneficios" class="beneficios-section">
+    <div class="container">
+      <h2 class="text-center mb-2" style="font-family:'Montserrat',Arial,sans-serif;font-weight:bold;">
+        Por Que Escolher Energia <span style="color:#2ecc71;">Solar</span>?
+      </h2>
+      <p class="text-center mb-5" style="color:#34495e;font-size:1.15rem;">
+        Descubra os benefícios exclusivos que tornam a energia solar o investimento mais inteligente para o seu futuro
+      </p>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-lightning-charge"></i></div>
+            <div class="beneficio-title">Economia de até 90%</div>
+            <div>Reduza drasticamente sua conta de energia elétrica e tenha mais dinheiro no final do mês</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-leaf"></i></div>
+            <div class="beneficio-title">100% Sustentável</div>
+            <div>Contribua para um planeta mais limpo gerando sua própria energia renovável</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-shield-check"></i></div>
+            <div class="beneficio-title">25 Anos de Garantia</div>
+            <div>Cobertura completa e tranquilidade por mais de duas décadas</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-graph-up-arrow"></i></div>
+            <div class="beneficio-title">Valorização do Imóvel</div>
+            <div>Seu imóvel fica mais valorizado e atrativo no mercado</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-house-check"></i></div>
+            <div class="beneficio-title">Independência Energética</div>
+            <div>Produza sua própria energia e fique menos dependente das concessionárias</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-award"></i></div>
+            <div class="beneficio-title">Instalação Certificada</div>
+            <div>Equipe técnica especializada e certificada para máxima segurança</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simulador Interativo -->
+  <section id="simulador" class="simulador-section">
+    <div class="container">
+      <h2 class="text-center mb-2" style="font-family:'Montserrat',Arial,sans-serif;font-weight:bold;">
+        Simulador de <span style="color:#2ecc71;">Economia</span>
+      </h2>
+      <p class="text-center mb-5" style="color:#34495e;font-size:1.15rem;">
+        Descubra quanto você pode economizar com energia solar personalizada para sua casa
+      </p>
+      <div class="row justify-content-center">
+        <div class="col-lg-5 mb-4">
+          <div class="simulador-card">
+            <div class="simulador-title text-start"><i class="bi bi-calculator2 me-2"></i>Dados da Sua Casa</div>
+            <form id="formSimulador">
+              <div class="mb-4">
+                <label for="gasto" class="form-label simulador-label">Conta Mensal de Energia (R$)</label>
+                <input type="range" class="form-range" min="50" max="1000" step="10" id="gasto" value="630" oninput="gastoVal.innerText = 'R$ ' + this.value">
+                <div class="d-flex justify-content-between">
+                  <span>R$ 50</span>
+                  <span id="gastoVal" style="color:#2ecc71;font-weight:bold;">R$ 630</span>
+                  <span>R$ 1000</span>
+                </div>
+              </div>
+              <div class="mb-4">
+                <label for="area" class="form-label simulador-label">Área do Telhado (m²)</label>
+                <input type="range" class="form-range" min="20" max="200" step="5" id="area" value="50" oninput="areaVal.innerText = this.value + ' m²'">
+                <div class="d-flex justify-content-between">
+                  <span>20 m²</span>
+                  <span id="areaVal" style="color:#2ecc71;font-weight:bold;">50 m²</span>
+                  <span>200 m²</span>
+                </div>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-cta btn-lg">Calcular Economia</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-5 mb-4">
+          <div class="simulador-card h-100 d-flex flex-column align-items-center justify-content-center">
+            <div class="simulador-title text-start"><i class="bi bi-lightning-charge me-2"></i>Resultados da Simulação</div>
+            <div id="simuladorResultado" class="simulador-result mt-4">
+              <div class="text-center text-muted">
+                <i class="bi bi-calculator display-4"></i>
+                <div class="mt-2">Preencha os dados acima para ver sua economia potencial</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-5" style="background:#f1f3f7;">
+    <div class="container">
+      <h2 class="text-center mb-4" style="font-family:'Montserrat',Arial,sans-serif;color:#1a3d2c;font-weight:bold;">Fale Conosco</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <form class="p-4 p-md-5 bg-white rounded-4 shadow">
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome</label>
+              <input type="text" class="form-control" id="nome" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="mensagem" class="form-label">Mensagem</label>
+              <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn btn-cta btn-lg px-5">Enviar</button>
+            </div>
+          </form>
+          <div class="mt-4 text-center" style="color:#1a3d2c;">
+            <div class="mb-2"><strong>Email:</strong> contato@energiasolar.com</div>
+            <div class="mb-2"><strong>Telefone:</strong> (11) 99999-9999</div>
+            <div class="mb-2"><strong>Endereço:</strong> Av. Sustentável, 123 - São Paulo, SP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo mb-2"><i class="bi bi-sun-fill me-2"></i>EnergiaSolar</div>
+      <div class="mb-2">
+        <a href="#">Início</a> ·
+        <a href="#beneficios">Benefícios</a> ·
+        <a href="#simulador">Simulador</a> ·
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="mb-2">
+        <a href="#" title="Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" title="Facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" title="LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div style="color:#fff;font-size:0.95rem;">&copy; 2025 EnergiaSolar · Todos os direitos reservados</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
